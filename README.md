@@ -28,6 +28,10 @@ Total RNA was sequenced on the Illumina HiSeq 2500 platform, counts were normali
 - Tested with **R version 4.5.0**  
 - Make sure to install all dependencies before running the script.
 
+<p align="center"> 
+    <img src="figure/pipeline.png" width="500" style="margin: 10px;">
+</p>
+
 ## Analysis
 
 ### 1. Data Normalization
